@@ -54,7 +54,7 @@
 
         DEFAULT_us {
             bindings = <
-&kp Q             &kp W             &kp E         &kp R                 &kp T                                          &kp Y        &kp U  &lt 8 I    &kp O    &kp P
+&kp Q             &kp W             &kp E         &kp R                 &kp T                                          &kp Y        &kp U  &lt 7 I    &kp O    &kp P
 &kp A             &kp S             &kp D         &kp F                 &kp G        &kp LS(LG(S))      &kp QUESTION   &kp H        &kp J  &kp K      &kp L    &kp ENTER
 &kp Z             &kp X             &kp C         &kp V                 &kp B        &kp DELETE         &kp SLASH      &kp N        &kp M  &kp COMMA  &kp DOT  &kp RIGHT_SHIFT
 &kp LEFT_COMMAND  &mt LEFT_WIN TAB  &kp LEFT_ALT  &mt LEFT_SHIFT MINUS  &lt 5 LANG1  &lt 4 LANG2        &kp BACKSPACE  &lt 2 SPACE                             &to 2
@@ -74,7 +74,7 @@
 
         NUM_us {
             bindings = <
-&kp PERCENT  &kp N7  &kp N8  &kp N9  &kp SLASH                                 &kp SINGLE_QUOTE  &kp LEFT_PARENTHESIS  &lt 8 RPAR         &kp LEFT_BRACE  &kp RIGHT_BRACE
+&kp PERCENT  &kp N7  &kp N8  &kp N9  &kp SLASH                                 &kp SINGLE_QUOTE  &kp LEFT_PARENTHESIS  &lt 7 RPAR         &kp LEFT_BRACE  &kp RIGHT_BRACE
 &kp EQUAL    &kp N4  &kp N5  &kp N6  &kp ASTRK  &trans      &kp DOUBLE_QUOTES  &kp COLON         &kp LEFT_BRACKET      &kp RIGHT_BRACKET  &kp AT_SIGN     &trans
 &kp PERIOD   &kp N1  &kp N2  &kp N3  &kp PLUS   &trans      &kp TILDE          &kp SEMICOLON     &kp LESS_THAN         &kp GREATER_THAN   &trans          &trans
 &trans       &kp N0  &N00    &trans  &kp UNDER  &trans      &trans             &trans                                                                     &to 0
@@ -83,7 +83,7 @@
 
         NUM_jis {
             bindings = <
-&kp PERCENT  &kp N7  &kp N8  &kp N9  &kp F17                             &kp F18        &kp ASTERISK  &lt 8 LPAR     &kp RIGHT_BRACE  &kp PIPE
+&kp PERCENT  &kp N7  &kp N8  &kp N9  &kp F17                             &kp F18        &kp ASTERISK  &lt 7 LPAR     &kp RIGHT_BRACE  &kp PIPE
 &kp F15      &kp N4  &kp N5  &kp N6  &kp F21    &trans      &kp AT_SIGN  &kp SQT        &kp RBKT      &kp BACKSLASH  &kp LBKT         &trans
 &kp PERIOD   &kp N1  &kp N2  &kp N3  &kp COLON  &trans      &kp F14      &kp SEMICOLON  &kp LT        &kp GT         &trans           &trans
 &trans       &kp N0  &N00    &trans  &kp F13    &trans      &trans       &trans                                                       &to 1
